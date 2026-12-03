@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Banner ASCII" width="100%" />
+  <img src="./banner.svg" alt="Banner ASCII" width="100%" />
 </p>
 
 <br />
